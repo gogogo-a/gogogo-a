@@ -21,9 +21,9 @@
 
 `Python` `Go` `TypeScript` `Vue 3` `FastAPI` `Django` `Next.js` `MySQL` `Redis` `MongoDB` `Milvus` `Docker`
 
-## 🌱 开源贡献
+## 🌱 开源
 
-- [modelcontextprotocol/typescript-sdk#3305](https://github.com/modelcontextprotocol/typescript-sdk/pull/3305) — 为 `tools/call` 中间件新增 `onToolError` 钩子
+- [modelcontextprotocol/typescript-sdk#3305](https://github.com/modelcontextprotocol/typescript-sdk/pull/3305) （Open）— 为 `tools/call` 中间件新增 `onToolError` 钩子
 
 ## 📫 联系
 

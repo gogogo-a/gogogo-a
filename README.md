@@ -1,31 +1,16 @@
-# Hi, I'm hao 👋
+### Hi, I'm hao
 
-**AI Agent 开发 · 全栈应用**
+I build AI agents, RAG systems, and full-stack web apps — mostly in Python, Go, and TypeScript.
 
-专注 AI Agent 的工程化落地：RAG 知识库、多智能体协作、工具调用与完整产品交付。
+#### Selected projects
 
----
+- [MiniCode](https://github.com/gogogo-a/MiniCode) — Local Python coding agent with tool use, permissions, context compression, subagents, and MCP support.
+- [Agent-Portfolio](https://github.com/gogogo-a/Agent-Portfolio) — Notes and implementations from enterprise AI agent projects (workflows, RAG, automated review, text-to-SQL).
+- [rag-platform](https://github.com/gogogo-a/rag-platform) — RAG Q&A platform with Vue 3, FastAPI, MongoDB, Milvus, and Redis.
+- [blood](https://github.com/gogogo-a/blood) — Personalized diabetes management app built with Django, Vue 3, and a Neo4j knowledge graph.
+- [KamaCache](https://github.com/gogogo-a/KamaCache) — Distributed cache in Go using etcd, consistent hashing, LRU, and gRPC.
+- [go_chat](https://github.com/gogogo-a/go_chat) — Real-time chat application with Go, Vue 3, WebSocket, and WebRTC.
 
-## 🚀 精选项目
+#### Open source
 
-| 项目 | 简介 |
-| --- | --- |
-| [Agent-Portfolio](https://github.com/gogogo-a/Agent-Portfolio) | 企业内部 AI Agent 项目作品集：智能体工作流、RAG 知识库、智能审核与问数 |
-| [MiniCode](https://github.com/gogogo-a/MiniCode) | Python 本地 AI 编程代理：工具调用、权限控制、记忆、子代理与 MCP 扩展 |
-| [rag-platform](https://github.com/gogogo-a/rag-platform) | 企业级 RAG 智能问答平台：Vue 3 + FastAPI + MongoDB + Milvus + Redis |
-| [blood](https://github.com/gogogo-a/blood) | 智护血糖：AI 个性化控糖系统，Django + Vue 3 + Neo4j 知识图谱 |
-| [KamaCache](https://github.com/gogogo-a/KamaCache) | 分布式缓存：etcd + 一致性哈希 + LRU + gRPC |
-| [go_chat](https://github.com/gogogo-a/go_chat) | GoChat：Go + Vue 3 即时通讯，WebSocket + WebRTC |
-
-## 🛠 技术栈
-
-`Python` `Go` `TypeScript` `Vue 3` `FastAPI` `Django` `Next.js` `MySQL` `Redis` `MongoDB` `Milvus` `Docker`
-
-## 🌱 开源
-
-- [modelcontextprotocol/typescript-sdk#3305](https://github.com/modelcontextprotocol/typescript-sdk/pull/3305) （Open）— 为 `tools/call` 中间件新增 `onToolError` 钩子
-
-## 📫 联系
-
-- Email: 18031422969@163.com
-- GitHub: [@gogogo-a](https://github.com/gogogo-a)
+- [modelcontextprotocol/typescript-sdk#3305](https://github.com/modelcontextprotocol/typescript-sdk/pull/3305) — Add `onToolError` hook to `tools/call` middleware.
